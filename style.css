@@ -1,0 +1,111 @@
+/* ------------------------------
+   ESTILOS GENERALES
+--------------------------------*/
+body {
+    background-color: #f7f7f7;
+    font-family: "Inter", sans-serif;
+    scroll-behavior: smooth;
+}
+
+.section-title {
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+.division-line {
+    width: 80px;
+    height: 4px;
+    background: #007bff;
+    margin: 0 auto 30px;
+    border-radius: 50px;
+}
+
+/* NAVBAR CON EFECTO VIDRIO */
+.nav-blur {
+    backdrop-filter: blur(10px);
+}
+
+/* ------------------------------
+   HERO SECTION
+--------------------------------*/
+.hero-section {
+    background: linear-gradient(120deg, #0055ff, #00a0ff);
+    padding: 80px 0;
+}
+
+.text-accent {
+    color: #ffdd4a;
+}
+
+.profile-img {
+    width: 300px;
+    transition: 0.3s;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+/* BOTÓN SUAVE */
+.btn-soft {
+    transition: 0.3s;
+}
+
+.btn-soft:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* SECCIONES CON FADE */
+.fade-section {
+    animation: fadeUp 1s ease-in-out;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ------------------------------
+   SKILLS CARDS
+--------------------------------*/
+.skill-card {
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ------------------------------
+   PROJECT CARDS
+--------------------------------*/
+.project-card img {
+    transition: 0.4s;
+}
+
+.project-card:hover img {
+    transform: scale(1.05);
+}
+
+.project-card {
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* INPUTS */
+form input,
+form textarea {
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer i {
+    font-size: 1.3rem;
+    transition: 0.3s;
+}
+
+footer i:hover {
+    color: #0d6efd;
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Miguel Angel </title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <!-- ANIMACIONES -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <!-- ESTILOS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm nav-blur sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-code-slash"></i> Miguel Angel
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="#about">Sobre Mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-section text-white d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center min-vh-75">
+                <div class="col-lg-6 animate__animated animate__fadeInLeft">
+                    <h1 class="display-3 fw-bold mb-3">Hola, soy <span class="text-accent">Miguel Angel</span></h1>
+                    <p class="lead mb-4">Desarrollador Full Stack apasionado por crear experiencias web increíbles</p>
+                    <div class="d-flex gap-3">
+                        <a href="#projects" class="btn btn-light btn-lg btn-soft">Ver Proyectos</a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg">Contactar</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center animate__animated animate__fadeInRight">
+                    <img src="foto.jpeg" alt="Profile" class="img-fluid rounded-circle shadow-lg profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="about" class="py-5 fade-section">
+        <div class="container">
+            <h2 class="section-title text-center">Sobre Mí</h2>
+            <p class="division-line"></p>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <p class="lead text-center">
+                        Soy un desarrollador web con 5 años de experiencia creando aplicaciones modernas y escalables. 
+                        Me especializo en React, Node.js y diseño responsive.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="skills" class="py-5 bg-light fade-section">
+        <div class="container">
+            <h2 class="section-title text-center">Habilidades</h2>
+            <p class="division-line"></p>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card skill-card h-100 text-center border-0 shadow-sm">
+                        <div class="card-body">
+                            <i class="bi bi-palette display-4 text-primary mb-3"></i>
+                            <h5 class="card-title">Diseño UI/UX</h5>
+                            <p class="card-text">Interfaces intuitivas, limpias y atractivas visualmente.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card skill-card h-100 text-center border-0 shadow-sm">
+                        <div class="card-body">
+                            <i class="bi bi-code-square display-4 text-success mb-3"></i>
+                            <h5 class="card-title">Frontend</h5>
+                            <p class="card-text">React, Vue, HTML, CSS, JavaScript moderno.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card skill-card h-100 text-center border-0 shadow-sm">
+                        <div class="card-body">
+                            <i class="bi bi-server display-4 text-danger mb-3"></i>
+                            <h5 class="card-title">Backend</h5>
+                            <p class="card-text">Node.js, Express, MongoDB, PostgreSQL.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="projects" class="py-5 fade-section">
+        <div class="container">
+            <h2 class="section-title text-center">Mis Proyectos</h2>
+            <p class="division-line"></p>
+
+            <div class="row g-4">
+                <!-- Proyecto 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop" class="card-img-top" alt="Proyecto 1">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Web App</span>
+                            <h5>E-commerce Platform</h5>
+                            <p>Plataforma de comercio electrónico con React y Node.js.</p>
+                            <a href="#" class="btn btn-outline-primary">Ver Más</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=250&fit=crop" class="card-img-top" alt="Proyecto 2">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Mobile</span>
+                            <h5>Task Manager App</h5>
+                            <p>Aplicación de gestión de tareas con React Native.</p>
+                            <a href="#" class="btn btn-outline-primary">Ver Más</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=250&fit=crop" class="card-img-top" alt="Proyecto 3">
+                        <div class="card-body">
+                            <span class="badge bg-danger mb-2">Dashboard</span>
+                            <h5>Analytics Dashboard</h5>
+                            <p>Visualización de datos en tiempo real.</p>
+                            <a href="#" class="btn btn-outline-primary">Ver Más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contact" class="py-5 bg-light fade-section">
+        <div class="container">
+            <h2 class="section-title text-center">Contacto</h2>
+            <p class="division-line"></p>
+
+            <div class="row">
+                <div class="col-lg-6 mx-auto">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Nombre</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mensaje</label>
+                            <textarea class="form-control" rows="5"></textarea>
+                        </div>
+                        <button class="btn btn-primary w-100 btn-soft">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-4 text-center">
+        <p class="mb-0">&copy; Diciembre 2025 - Miguel Angel (UPDS). Todos los derechos reservados.</p>
+        <div class="mt-2">
+            <a href="#" class="text-white me-3"><i class="bi bi-github"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
